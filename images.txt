@@ -27,4 +27,6 @@
 # --platform=linux/arm64 nacos/nacos-server
 
 #rabbitmq:latest
-mockserver/mockserver:9.3.0-aot
+#mockserver/mockserver:9.3.0-aot
+maven:3.10-amazoncorretto-8
+amazoncorretto:8u514-al2027-jre
